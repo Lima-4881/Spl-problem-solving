@@ -1,0 +1,22 @@
+#include<stdio.h>
+int main()
+{
+    double a, x;
+    int num;
+
+    scanf("%lf", &a );
+
+    num = a;
+    x = a - num;
+
+    if(x <= 0)
+    {
+        printf("int %d\n", num);
+    }
+    else
+    {
+        printf("float %d %.3lf\n", num, x);
+    }
+
+    return 0;
+}

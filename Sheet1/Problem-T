@@ -1,0 +1,17 @@
+#include<stdio.h>
+int main()
+{
+    int m, n, o, temp, i,j,k;
+    scanf("%d%d%d", &m,&n,&o);
+    i=m;
+    j=n;
+    k=o;
+    if (m > n) {temp = m;m = n;n = temp;}
+    if (m > o) {temp = m;m = o;o = temp;}
+    if (n > o) {temp = n;n = o;o = temp;}
+
+    printf("%d\n%d\n%d\n\n",m,n,o);
+    printf("%d\n%d\n%d\n",i,j,k);
+    return 0;
+
+}
